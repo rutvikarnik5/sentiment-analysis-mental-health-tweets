@@ -16,6 +16,8 @@ pip install pandas numpy matplotlib seaborn nltk textblob scikit-learn tqdm
 
 Download the [Mental Health Awareness Campaign Twitter Dataset](https://www.kaggle.com/datasets/zoegreenslade/twittermhcampaignsentmentanalysis).
 
+If the above link does not work, download the four datasets from here: [Mental Health Datasets on Google Drive](https://drive.google.com/drive/folders/1GD3OIsYUXQOo9zUdTz4FU5fXo-wlWPrV?usp=sharing)
+
 Create a `data` folder in the repository root and place the following files inside:
 
 - EDAW.csv
