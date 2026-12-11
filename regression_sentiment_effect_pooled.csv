@@ -1,0 +1,13 @@
+model,outcome,sentiment (vs Neutral),pct_change,ci_low,ci_high,p_value
+VADER,log_num_of_likes,Negative,11.9963,11.1744,12.8243,0.0
+VADER,log_num_of_likes,Positive,20.1678,19.4811,20.8584,0.0
+VADER,log_num_of_rt,Negative,6.4787,5.8797,7.0811,0.0
+VADER,log_num_of_rt,Positive,8.43,7.9585,8.9036,0.0
+VADER,log_replies,Negative,7.1796,6.8609,7.4992,0.0
+VADER,log_replies,Positive,3.0369,2.8152,3.2591,0.0
+TextBlob,log_num_of_likes,Negative,2.1111,1.4238,2.8031,0.0
+TextBlob,log_num_of_likes,Positive,14.0315,13.4302,14.636,0.0
+TextBlob,log_num_of_rt,Negative,1.4648,0.9385,1.9938,0.0
+TextBlob,log_num_of_rt,Positive,4.463,4.0399,4.8878,0.0
+TextBlob,log_replies,Negative,1.732,1.4558,2.009,0.0
+TextBlob,log_replies,Positive,1.7688,1.5538,1.9842,0.0

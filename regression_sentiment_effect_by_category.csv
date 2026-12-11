@@ -1,0 +1,9 @@
+category,sentiment (vs Neutral),pct_change,ci_low,ci_high,p_value
+MHAW,Negative,8.7337,7.7573,9.7189,0.0
+MHAW,Positive,16.1422,15.3481,16.9417,0.0
+EDAW,Negative,19.8406,18.274,21.4278,0.0
+EDAW,Positive,35.2387,33.7629,36.7308,0.0
+UMHD,Negative,13.0616,7.3279,19.1015,0.0
+UMHD,Positive,4.8228,1.2641,8.5066,0.0075
+OCD,Negative,20.2734,8.8034,32.9527,0.0003
+OCD,Positive,16.8805,7.4884,27.0934,0.0003

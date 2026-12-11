@@ -1,0 +1,5 @@
+category,n_tweets,mean_vader,mean_textblob,pct_neg_vader,pct_pos_vader,pct_neg_textblob,pct_pos_textblob
+MHAW,555361,0.353,0.15,15.443,68.322,21.098,57.239
+EDAW,146394,0.167,0.146,25.167,50.719,11.201,49.684
+UMHD,21104,0.428,0.177,10.429,75.772,17.911,58.946
+OCD,3055,0.181,0.136,24.419,53.061,14.304,47.856
