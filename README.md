@@ -9,7 +9,7 @@ Analyzing Public Perception and Sentiment Towards Mental Health on Social Media
 Install the required Python libraries:
 
 ```bash
-pip install pandas numpy matplotlib seaborn nltk textblob scikit-learn tqdm
+pip install pandas numpy matplotlib seaborn nltk textblob scikit-learn tqdm scipy statsmodels
 ```
 
 ### Dataset
